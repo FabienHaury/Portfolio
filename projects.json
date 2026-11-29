@@ -66,7 +66,7 @@
       "projects": [
         {
           "name": "Making a website responsive.",
-          "description": "Exploring responsive web design through 2024 energy consumption data."
+          "description": "Exploring responsive web design through 2024 energy consumption data.",
           "languages": ["D3.js", "React"],
           "type": "website",
           "url": "https://fabienhaury.github.io/responsiveness/"
