@@ -62,14 +62,14 @@
       ]
     },
     {
-      "name": "Main course: responsivness",
+      "name": "Main course: responsiveness",
       "projects": [
         {
           "name": "Making a website responsive.",
           "description": "Exploring energy comsuption type for 2024.",
           "languages": ["D3.js", "React"],
           "type": "website",
-          "url": "https://fabienhaury.github.io/responsivness/"
+          "url": "https://fabienhaury.github.io/responsiveness/"
         }
       ]
     }
