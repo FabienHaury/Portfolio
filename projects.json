@@ -72,6 +72,18 @@
           "url": "https://fabienhaury.github.io/responsiveness/"
         }
       ]
+    },
+    {
+      "name": "Main course: Hoover & Tooltip",
+      "projects": [
+        {
+          "name": "Making hoovering effect and tooltip.",
+          "description": "Using the website made in the previous module, add hoover effect and tooltip.",
+          "languages": ["D3.js", "React"],
+          "type": "website",
+          "url": "https://fabienhaury.github.io/hoover-tooltip/"
+        }
+      ]
     }
   ]
 }
