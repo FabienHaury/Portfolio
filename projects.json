@@ -74,14 +74,14 @@
       ]
     },
     {
-      "name": "Main course: Hoover & Tooltip",
+      "name": "Main course: Hover & Tooltip",
       "projects": [
         {
-          "name": "Making hoovering effect and tooltip.",
-          "description": "Using the website made in the previous module, add hoover effect and tooltip.",
+          "name": "Making hovering effect and tooltip.",
+          "description": "Using the website made in the previous module, add hover effect and tooltip.",
           "languages": ["D3.js", "React"],
           "type": "website",
-          "url": "https://fabienhaury.github.io/hoover-tooltip/"
+          "url": "https://fabienhaury.github.io/hover-tooltip/"
         }
       ]
     }
