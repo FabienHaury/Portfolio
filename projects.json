@@ -84,6 +84,18 @@
           "url": "https://fabienhaury.github.io/hover-tooltip/"
         }
       ]
+    },
+    {
+      "name": "Main course: Data fetching",
+      "projects": [
+        {
+          "name": "Collecting data.",
+          "description": "Making a weekly temperature heatmap by fetching the data from open-meteo API.",
+          "languages": ["D3.js", "React"],
+          "type": "website",
+          "url": "https://fabienhaury.github.io/data-fetching/"
+        }
+      ]
     }
   ]
 }
