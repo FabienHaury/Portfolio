@@ -96,6 +96,18 @@
           "url": "https://fabienhaury.github.io/data-fetching/"
         }
       ]
+    },
+    {
+      "name": "Main course: Animating",
+      "projects": [
+        {
+          "name": "Animating charts.",
+          "description": "Learning how to make animated charts.",
+          "languages": ["D3.js", "React"],
+          "type": "website",
+          "url": "https://fabienhaury.github.io/animation/"
+        }
+      ]
     }
   ]
 }
