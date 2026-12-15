@@ -1,126 +1,43 @@
 # Fabien Haury — Portfolio
 
-A personal portfolio showcasing my work in **D3.js, data visualization, and creative coding**.
+Portfolio statique de Data Analyst, construit pour fonctionner en local et sur GitHub Pages.
 
-🌐 **Live website:** [fabienhaury.github.io/Portfolio](https://fabienhaury.github.io/Portfolio/)
+## Lancer en local
 
-## Overview
-
-This repository contains my personal portfolio website, bringing together projects developed through the D3.js course and independent experiments.
-
-The website features a responsive design, a light/dark theme toggle, and an animated D3.js visualization illustrating how raw data can reveal patterns and trends.
-
-## Features
-
-- **D3.js Course:** A collection of exercises, data analyses, and visualizations.
-- **Personal Projects:** Independent experiments and creative coding projects.
-- **Animated Visualization:** A scatter plot with group-specific regression lines.
-- **Light and Dark Themes:** A theme toggle with saved preferences.
-- **Responsive Design:** A layout designed for different screen sizes.
-- **Automated Deployment:** GitHub Actions generates project listings and deploys the website to GitHub Pages.
-
-## Built With
-
-- HTML5
-- CSS3
-- JavaScript
-- [D3.js](https://d3js.org/)
-- Python 3
-- GitHub Actions
-- GitHub Pages
-
-## Project Structure
-
-```text
-.
-├── index.html
-├── style.css
-├── script.js
-├── generate-course.py
-├── projects.json
-├── personal-projects.json
-├── Images/
-│   └── photo_profile.jpg
-└── .github/
-    └── workflows/
-        └── deploy.yml
-```
-
-## Adding Projects
-
-Project listings are generated from JSON files, so new projects can be added without manually editing the HTML.
-
-### D3.js Course Projects
-
-Add projects to `projects.json`:
-
-```json
-{
-  "sections": [
-    {
-      "name": "Data Visualization",
-      "projects": [
-        {
-          "name": "My Project",
-          "description": "A short project description.",
-          "url": "https://github.com/username/project"
-        }
-      ]
-    }
-  ]
-}
-```
-
-### Personal Projects
-
-Add projects to `personal-projects.json`. Projects can be organized into sections and optional nested subsections.
-
-Each project requires a `name` and a `url`. The `description` field is optional.
-
-## Run Locally
-
-Clone the repository:
+Depuis la racine du dépôt :
 
 ```bash
-git clone https://github.com/FabienHaury/portfolio.git
-cd portfolio
+python -m http.server 8000
 ```
 
-Start a local development server:
+Puis ouvrir <http://localhost:8000>.
 
-```bash
-python3 -m http.server 8000
-```
+Le serveur HTTP est nécessaire : le navigateur charge les deux catalogues JSON avec `fetch()`.
 
-Open [http://localhost:8000](http://localhost:8000) in your browser.
+## Ingestion des projets — pipeline conservé
 
-To regenerate the project listings after modifying the JSON files, run:
+Les fichiers JSON restent les sources de vérité :
 
-```bash
-python3 generate-course.py
-```
+- `projects.json` : projets du cursus (React Foundation et Main Course).
+- `personal-projects.json` : projets personnels, organisés en sections et sous-sections.
 
-This updates `index.html` with the latest project listings.
+Les scripts Python existants restent en place et inchangés :
 
-## Deployment
+- `generate-previews.py` capture les projets web/ interactifs avec Playwright dans `Images/previews/`.
+- `generate-course.py` génère les listings HTML à partir des deux JSON, dans les deux marqueurs conservés dans `index.html`.
 
-The website is hosted on GitHub Pages and deployed automatically through GitHub Actions whenever changes are pushed to the `main` branch.
+Le frontend utilise les listings générés lorsqu'ils sont présents (déploiement), et lit directement les JSON en local si les templates sont encore vides. Les filtres et la sélection aléatoire sont donc alimentés par les mêmes données.
 
-The workflow:
+## Technologies
 
-1. Checks out the repository.
-2. Configures GitHub Pages.
-3. Generates project listings using Python.
-4. Uploads the website as a Pages artifact.
-5. Deploys the website.
+- HTML, CSS et JavaScript natifs pour le frontend statique.
+- Python et Playwright pour l'ingestion et les captures.
+- GitHub Actions et GitHub Pages pour le déploiement.
 
-## Contact
+Aucun serveur Node ni étape de compilation n'est nécessaire pour lancer le site.
 
-- 📧 [Email](mailto:67912775+FabienHaury@users.noreply.github.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/fabienhaury/)
-- 📄 [Mon CV](https://github.com/FabienHaury/CV-Resume/blob/main/CV_Haury_Fabien.pdf)
-- 💻 [GitHub](https://github.com/FabienHaury)
+## Déploiement
 
----
+Le workflow `.github/workflows/deploy.yml` est conservé. Sur un push vers `main`, il installe les dépendances Python, génère les captures, génère les listings HTML et publie le site sur GitHub Pages.
 
-*Built with curiosity for data, code, and visual storytelling.*
+Les chemins des ressources sont relatifs (`./...`) afin de fonctionner à la racine du serveur local comme dans un dépôt GitHub Pages.
