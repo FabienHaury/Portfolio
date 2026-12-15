@@ -14,7 +14,15 @@
               "type": "static",
               "image": "https://raw.githubusercontent.com/FabienHaury/TidyTuesday/refs/heads/main/Data%20analysis/Australian%20Frogs/Plots/Graphics/graph_map_genus_Crinia.png",
               "url": "https://github.com/FabienHaury/TidyTuesday/tree/main/Data%20analysis/Australian%20Frogs"
-            }
+            },
+    {
+      "name": "What have we been watching on Netflix?",
+      "languages": ["R"],
+      "description": "TidyTuesday 2025-07-29",
+      "type": "static",
+      "image": "https://raw.githubusercontent.com/FabienHaury/TidyTuesday/refs/heads/main/Data%20analysis/What%20have%20we%20been%20watching%20on%20Netflix%3F/Plots/Tables/tab_movies_best_title.png",
+      "url": "https://github.com/FabienHaury/TidyTuesday/tree/main/Data%20analysis/What%20have%20we%20been%20watching%20on%20Netflix%3F"
+    }
           ]
         },
         {
